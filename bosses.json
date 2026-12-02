@@ -1,27 +1,27 @@
 {
-  "semana": "Actualizado el 2026-11-28",
+  "semana": "Actualizado el 2026-12-02",
   "nota": "Datos generados automáticamente a partir de simulaciones de Pokébattler (atacantes nivel 40). Son estimaciones.",
   "fuente": "Datos: Pokébattler (pokebattler.com)",
   "jefes": [
     {
-      "id": "deoxys-attack-form",
-      "nombre": "Deoxys Attack",
-      "dex": 0,
+      "id": "regidrago",
+      "nombre": "Regidrago",
+      "dex": 895,
       "tipo_incursion": "5 estrellas",
       "tipos": [
-        "Psíquico"
+        "Dragón"
       ],
       "debilidades": [
         {
-          "tipo": "Bicho",
+          "tipo": "Hielo",
           "multiplicador": 1.6
         },
         {
-          "tipo": "Fantasma",
+          "tipo": "Dragón",
           "multiplicador": 1.6
         },
         {
-          "tipo": "Siniestro",
+          "tipo": "Hada",
           "multiplicador": 1.6
         }
       ],
@@ -33,421 +33,98 @@
       },
       "clima": {
         "mejor": [
-          "Niebla"
+          "Viento",
+          "Nieve"
         ],
         "evitar": [],
         "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
         "verificar": false
       },
       "atacantes": [
-        {
-          "pokemon": "Mega Houndoom",
-          "dex": 229,
-          "rapido": "Snarl",
-          "cargado": "Dark Pulse Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Necrozma Dawn Wings",
-          "dex": 0,
-          "rapido": "Shadow Claw",
-          "cargado": "Moongeist Beam",
-          "verificar": false
-        },
-        {
-          "pokemon": "Darkrai Oscuro",
-          "dex": 491,
-          "rapido": "Snarl",
-          "cargado": "Foul Play",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Tyranitar",
-          "dex": 248,
-          "rapido": "Bite",
-          "cargado": "Brutal Swing",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Absol",
-          "dex": 359,
-          "rapido": "Snarl",
-          "cargado": "Brutal Swing",
-          "verificar": false
-        },
-        {
-          "pokemon": "Hydreigon Oscuro",
-          "dex": 635,
-          "rapido": "Bite",
-          "cargado": "Brutal Swing",
-          "verificar": false
-        }
-      ]
-    },
-    {
-      "id": "deoxys-defense-form",
-      "nombre": "Deoxys Defense",
-      "dex": 0,
-      "tipo_incursion": "5 estrellas",
-      "tipos": [
-        "Psíquico"
-      ],
-      "debilidades": [
-        {
-          "tipo": "Bicho",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Fantasma",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Siniestro",
-          "multiplicador": 1.6
-        }
-      ],
-      "jugadores": {
-        "minimo": 2,
-        "recomendado": 3,
-        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
-        "verificar": false
-      },
-      "clima": {
-        "mejor": [
-          "Niebla"
-        ],
-        "evitar": [],
-        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
-        "verificar": false
-      },
-      "atacantes": [
-        {
-          "pokemon": "Mega Houndoom",
-          "dex": 229,
-          "rapido": "Snarl",
-          "cargado": "Dark Pulse Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Chandelure",
-          "dex": 609,
-          "rapido": "Hex",
-          "cargado": "Ominous Wind Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Necrozma Dawn Wings",
-          "dex": 0,
-          "rapido": "Psycho Cut",
-          "cargado": "Moongeist Beam",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Beedrill",
-          "dex": 15,
-          "rapido": "Bug Bite",
-          "cargado": "Fell Stinger Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Gengar",
-          "dex": 94,
-          "rapido": "Lick",
-          "cargado": "Shadow Ball",
-          "verificar": false
-        },
-        {
-          "pokemon": "Darkrai Oscuro",
-          "dex": 491,
-          "rapido": "Snarl",
-          "cargado": "Foul Play",
-          "verificar": false
-        }
-      ]
-    },
-    {
-      "id": "deoxys-normal-form",
-      "nombre": "Deoxys Normal",
-      "dex": 0,
-      "tipo_incursion": "5 estrellas",
-      "tipos": [
-        "Psíquico"
-      ],
-      "debilidades": [
-        {
-          "tipo": "Bicho",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Fantasma",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Siniestro",
-          "multiplicador": 1.6
-        }
-      ],
-      "jugadores": {
-        "minimo": 1,
-        "recomendado": 2,
-        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
-        "verificar": false
-      },
-      "clima": {
-        "mejor": [
-          "Niebla"
-        ],
-        "evitar": [],
-        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
-        "verificar": false
-      },
-      "atacantes": [
-        {
-          "pokemon": "Mega Houndoom",
-          "dex": 229,
-          "rapido": "Snarl",
-          "cargado": "Dark Pulse Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Chandelure",
-          "dex": 609,
-          "rapido": "Hex",
-          "cargado": "Ominous Wind Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Necrozma Dawn Wings",
-          "dex": 0,
-          "rapido": "Shadow Claw",
-          "cargado": "Moongeist Beam",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Tyranitar",
-          "dex": 248,
-          "rapido": "Bite",
-          "cargado": "Brutal Swing",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Mewtwo Y",
-          "dex": 150,
-          "rapido": "Psycho Cut",
-          "cargado": "Shadow Ball",
-          "verificar": false
-        },
-        {
-          "pokemon": "Darkrai Oscuro",
-          "dex": 491,
-          "rapido": "Snarl",
-          "cargado": "Foul Play",
-          "verificar": false
-        }
-      ]
-    },
-    {
-      "id": "deoxys-speed-form",
-      "nombre": "Deoxys Speed",
-      "dex": 0,
-      "tipo_incursion": "5 estrellas",
-      "tipos": [
-        "Psíquico"
-      ],
-      "debilidades": [
-        {
-          "tipo": "Bicho",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Fantasma",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Siniestro",
-          "multiplicador": 1.6
-        }
-      ],
-      "jugadores": {
-        "minimo": 2,
-        "recomendado": 2,
-        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
-        "verificar": false
-      },
-      "clima": {
-        "mejor": [
-          "Niebla"
-        ],
-        "evitar": [],
-        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
-        "verificar": false
-      },
-      "atacantes": [
-        {
-          "pokemon": "Mega Houndoom",
-          "dex": 229,
-          "rapido": "Snarl",
-          "cargado": "Dark Pulse Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Chandelure",
-          "dex": 609,
-          "rapido": "Hex",
-          "cargado": "Ominous Wind Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Necrozma Dawn Wings",
-          "dex": 0,
-          "rapido": "Shadow Claw",
-          "cargado": "Moongeist Beam",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Tyranitar",
-          "dex": 248,
-          "rapido": "Bite",
-          "cargado": "Brutal Swing",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Gengar",
-          "dex": 94,
-          "rapido": "Shadow Claw",
-          "cargado": "Shadow Ball",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Beedrill",
-          "dex": 15,
-          "rapido": "Infestation",
-          "cargado": "Fell Stinger Plus",
-          "verificar": false
-        }
-      ]
-    },
-    {
-      "id": "beedrill-mega",
-      "nombre": "Mega Beedrill",
-      "dex": 15,
-      "tipo_incursion": "Mega",
-      "tipos": [
-        "Bicho",
-        "Veneno"
-      ],
-      "debilidades": [
-        {
-          "tipo": "Fuego",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Volador",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Psíquico",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Roca",
-          "multiplicador": 1.6
-        }
-      ],
-      "jugadores": {
-        "minimo": 1,
-        "recomendado": 1,
-        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
-        "verificar": false
-      },
-      "clima": {
-        "mejor": [
-          "Viento"
-        ],
-        "evitar": [],
-        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
-        "verificar": false
-      },
-      "atacantes": [
-        {
-          "pokemon": "Mega Mewtwo Y",
-          "dex": 150,
-          "rapido": "Psycho Cut",
-          "cargado": "Future Sight Plus",
-          "verificar": false
-        },
         {
           "pokemon": "Mega Rayquaza",
           "dex": 384,
-          "rapido": "Air Slash",
-          "cargado": "Dragon Ascent",
+          "rapido": "Dragon Tail",
+          "cargado": "Breaking Swipe",
           "verificar": false
         },
         {
-          "pokemon": "Mega Mewtwo X",
-          "dex": 150,
-          "rapido": "Psycho Cut",
-          "cargado": "Psystrike",
+          "pokemon": "Eternatus",
+          "dex": 890,
+          "rapido": "Dragon Tail",
+          "cargado": "Dynamax Cannon",
           "verificar": false
         },
         {
-          "pokemon": "Mega Delphox",
-          "dex": 655,
-          "rapido": "Fire Spin",
-          "cargado": "Mystical Fire Plus",
+          "pokemon": "Mega Dragonite",
+          "dex": 149,
+          "rapido": "Dragon Tail",
+          "cargado": "Outrage Plus",
           "verificar": false
         },
         {
-          "pokemon": "Mega Staraptor",
-          "dex": 398,
-          "rapido": "Wing Attack",
-          "cargado": "Brave Bird Plus",
+          "pokemon": "Mega Garchomp",
+          "dex": 445,
+          "rapido": "Dragon Tail",
+          "cargado": "Breaking Swipe",
           "verificar": false
         },
         {
-          "pokemon": "Mega Skarmory",
-          "dex": 227,
-          "rapido": "Air Slash",
-          "cargado": "Drill Peck Plus",
+          "pokemon": "Kyurem Black",
+          "dex": 0,
+          "rapido": "Dragon Tail",
+          "cargado": "Freeze Shock",
+          "verificar": false
+        },
+        {
+          "pokemon": "Kyurem White",
+          "dex": 0,
+          "rapido": "Dragon Breath",
+          "cargado": "Ice Burn",
           "verificar": false
         }
       ]
     },
     {
-      "id": "houndoom-mega",
-      "nombre": "Mega Houndoom",
-      "dex": 229,
+      "id": "slowbro-mega",
+      "nombre": "Mega Slowbro",
+      "dex": 80,
       "tipo_incursion": "Mega",
       "tipos": [
-        "Siniestro",
-        "Fuego"
+        "Agua",
+        "Psíquico"
       ],
       "debilidades": [
         {
-          "tipo": "Agua",
+          "tipo": "Eléctrico",
           "multiplicador": 1.6
         },
         {
-          "tipo": "Lucha",
+          "tipo": "Planta",
           "multiplicador": 1.6
         },
         {
-          "tipo": "Tierra",
+          "tipo": "Bicho",
           "multiplicador": 1.6
         },
         {
-          "tipo": "Roca",
+          "tipo": "Fantasma",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Siniestro",
           "multiplicador": 1.6
         }
       ],
       "jugadores": {
         "minimo": 1,
-        "recomendado": 1,
+        "recomendado": 2,
         "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
         "verificar": false
       },
       "clima": {
         "mejor": [
+          "Niebla",
           "Lluvia"
         ],
         "evitar": [],
@@ -456,24 +133,86 @@
       },
       "atacantes": [
         {
+          "pokemon": "Mega Raichu Y",
+          "dex": 26,
+          "rapido": "Thunder Shock",
+          "cargado": "Zap Cannon Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Houndoom",
+          "dex": 229,
+          "rapido": "Snarl",
+          "cargado": "Dark Pulse Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Necrozma Dawn Wings",
+          "dex": 0,
+          "rapido": "Shadow Claw",
+          "cargado": "Moongeist Beam",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Chandelure",
+          "dex": 609,
+          "rapido": "Hex",
+          "cargado": "Ominous Wind Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Manectric",
+          "dex": 310,
+          "rapido": "Thunder Fang",
+          "cargado": "Discharge Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Raichu X",
+          "dex": 26,
+          "rapido": "Thunder Shock",
+          "cargado": "Volt Tackle Plus",
+          "verificar": false
+        }
+      ]
+    },
+    {
+      "id": "dialga-shadow-form",
+      "nombre": "Dialga Oscuro",
+      "dex": 483,
+      "tipo_incursion": "Oscuro",
+      "tipos": [
+        "Acero",
+        "Dragón"
+      ],
+      "debilidades": [
+        {
+          "tipo": "Lucha",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Tierra",
+          "multiplicador": 1.6
+        }
+      ],
+      "jugadores": {
+        "minimo": 3,
+        "recomendado": 4,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [],
+        "evitar": [],
+        "nota": "El clima casi no cambia el resultado en este jefe.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
           "pokemon": "Mega Mewtwo X",
           "dex": 150,
           "rapido": "Counter",
           "cargado": "Dynamic Punch Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Blaziken",
-          "dex": 257,
-          "rapido": "Counter",
-          "cargado": "Aura Sphere",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Greninja",
-          "dex": 658,
-          "rapido": "Water Shuriken",
-          "cargado": "Surf Plus",
           "verificar": false
         },
         {
@@ -484,10 +223,17 @@
           "verificar": false
         },
         {
-          "pokemon": "Mega Falinks",
-          "dex": 870,
+          "pokemon": "Primal Groudon",
+          "dex": 383,
+          "rapido": "Mud Shot",
+          "cargado": "Precipice Blades",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Blaziken",
+          "dex": 257,
           "rapido": "Counter",
-          "cargado": "Brick Break Plus",
+          "cargado": "Aura Sphere",
           "verificar": false
         },
         {
@@ -496,308 +242,12 @@
           "rapido": "Low Kick",
           "cargado": "Secret Sword",
           "verificar": false
-        }
-      ]
-    },
-    {
-      "id": "manectric-mega",
-      "nombre": "Mega Manectric",
-      "dex": 310,
-      "tipo_incursion": "Mega",
-      "tipos": [
-        "Eléctrico"
-      ],
-      "debilidades": [
-        {
-          "tipo": "Tierra",
-          "multiplicador": 1.6
-        }
-      ],
-      "jugadores": {
-        "minimo": 1,
-        "recomendado": 1,
-        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
-        "verificar": false
-      },
-      "clima": {
-        "mejor": [
-          "Viento"
-        ],
-        "evitar": [],
-        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
-        "verificar": false
-      },
-      "atacantes": [
-        {
-          "pokemon": "Primal Groudon",
-          "dex": 383,
-          "rapido": "Mud Shot",
-          "cargado": "Precipice Blades",
-          "verificar": false
         },
         {
-          "pokemon": "Mega Mewtwo Y",
-          "dex": 150,
-          "rapido": "Psycho Cut",
-          "cargado": "Future Sight Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Garchomp",
-          "dex": 445,
-          "rapido": "Mud Shot",
-          "cargado": "Earth Power",
-          "verificar": false
-        },
-        {
-          "pokemon": "Groudon Oscuro",
-          "dex": 383,
-          "rapido": "Mud Shot",
-          "cargado": "Precipice Blades",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Mewtwo X",
-          "dex": 150,
-          "rapido": "Psycho Cut",
-          "cargado": "Dynamic Punch Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Garchomp Oscuro",
-          "dex": 445,
-          "rapido": "Mud Shot",
-          "cargado": "Earth Power",
-          "verificar": false
-        }
-      ]
-    },
-    {
-      "id": "metagross-mega",
-      "nombre": "Mega Metagross",
-      "dex": 376,
-      "tipo_incursion": "Mega",
-      "tipos": [
-        "Acero",
-        "Psíquico"
-      ],
-      "debilidades": [
-        {
-          "tipo": "Fuego",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Tierra",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Fantasma",
-          "multiplicador": 1.6
-        },
-        {
-          "tipo": "Siniestro",
-          "multiplicador": 1.6
-        }
-      ],
-      "jugadores": {
-        "minimo": 1,
-        "recomendado": 2,
-        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
-        "verificar": false
-      },
-      "clima": {
-        "mejor": [
-          "Niebla"
-        ],
-        "evitar": [],
-        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
-        "verificar": false
-      },
-      "atacantes": [
-        {
-          "pokemon": "Mega Delphox",
-          "dex": 655,
-          "rapido": "Fire Spin",
-          "cargado": "Mystical Fire Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Houndoom",
-          "dex": 229,
-          "rapido": "Snarl",
-          "cargado": "Dark Pulse Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Chandelure",
-          "dex": 609,
-          "rapido": "Fire Spin",
-          "cargado": "Ominous Wind Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Primal Groudon",
-          "dex": 383,
-          "rapido": "Mud Shot",
-          "cargado": "Precipice Blades",
-          "verificar": false
-        },
-        {
-          "pokemon": "Reshiram Oscuro",
-          "dex": 643,
-          "rapido": "Fire Fang",
-          "cargado": "Fusion Flare",
-          "verificar": false
-        },
-        {
-          "pokemon": "Necrozma Dawn Wings",
-          "dex": 0,
-          "rapido": "Shadow Claw",
-          "cargado": "Moongeist Beam",
-          "verificar": false
-        }
-      ]
-    },
-    {
-      "id": "sableye-mega",
-      "nombre": "Mega Sableye",
-      "dex": 302,
-      "tipo_incursion": "Mega",
-      "tipos": [
-        "Siniestro",
-        "Fantasma"
-      ],
-      "debilidades": [
-        {
-          "tipo": "Hada",
-          "multiplicador": 1.6
-        }
-      ],
-      "jugadores": {
-        "minimo": 1,
-        "recomendado": 2,
-        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
-        "verificar": false
-      },
-      "clima": {
-        "mejor": [
-          "Viento",
-          "Lluvia"
-        ],
-        "evitar": [],
-        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
-        "verificar": false
-      },
-      "atacantes": [
-        {
-          "pokemon": "Mega Gardevoir",
-          "dex": 282,
-          "rapido": "Charm",
-          "cargado": "Dazzling Gleam",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Rayquaza",
-          "dex": 384,
-          "rapido": "Dragon Tail",
-          "cargado": "Dragon Ascent",
-          "verificar": false
-        },
-        {
-          "pokemon": "Zacian Crowned Sword",
-          "dex": 0,
-          "rapido": "Metal Claw",
-          "cargado": "Play Rough",
-          "verificar": false
-        },
-        {
-          "pokemon": "Gardevoir Oscuro",
-          "dex": 282,
-          "rapido": "Charm",
-          "cargado": "Dazzling Gleam",
-          "verificar": false
-        },
-        {
-          "pokemon": "Zamazenta Crowned Shield",
-          "dex": 0,
-          "rapido": "Metal Claw",
-          "cargado": "Behemoth Bash",
-          "verificar": false
-        },
-        {
-          "pokemon": "Eternatus",
-          "dex": 890,
-          "rapido": "Dragon Tail",
-          "cargado": "Dynamax Cannon",
-          "verificar": false
-        }
-      ]
-    },
-    {
-      "id": "tornadus-shadow-form",
-      "nombre": "Tornadus Oscuro",
-      "dex": 641,
-      "tipo_incursion": "Oscuro",
-      "tipos": [],
-      "debilidades": [],
-      "jugadores": {
-        "minimo": 3,
-        "recomendado": 4,
-        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
-        "verificar": false
-      },
-      "clima": {
-        "mejor": [
-          "Lluvia",
-          "Nieve"
-        ],
-        "evitar": [
-          "Niebla"
-        ],
-        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
-        "verificar": false
-      },
-      "atacantes": [
-        {
-          "pokemon": "Mega Manectric",
-          "dex": 310,
-          "rapido": "Thunder Fang",
-          "cargado": "Discharge Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Mewtwo Y",
-          "dex": 150,
-          "rapido": "Psycho Cut",
-          "cargado": "Future Sight Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Kyurem White",
-          "dex": 0,
-          "rapido": "Ice Fang",
-          "cargado": "Ice Burn",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Raichu X",
-          "dex": 26,
-          "rapido": "Thunder Shock",
-          "cargado": "Volt Tackle Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Mega Raichu Y",
-          "dex": 26,
-          "rapido": "Thunder Shock",
-          "cargado": "Zap Cannon Plus",
-          "verificar": false
-        },
-        {
-          "pokemon": "Zekrom Oscuro",
-          "dex": 644,
-          "rapido": "Charge Beam",
-          "cargado": "Fusion Bolt",
+          "pokemon": "Mega Falinks",
+          "dex": 870,
+          "rapido": "Counter",
+          "cargado": "Brick Break Plus",
           "verificar": false
         }
       ]
@@ -805,22 +255,52 @@
   ],
   "proximos": [
     {
-      "nombre": "Regidrago",
+      "nombre": "Cobalion",
       "tipo_incursion": "5 estrellas",
-      "desde": "2026-12-02",
-      "dex": 895
+      "desde": "2026-12-08",
+      "dex": 638
     },
     {
-      "nombre": "Mega Slowbro",
+      "nombre": "Heatran",
+      "tipo_incursion": "5 estrellas",
+      "desde": "2026-12-08",
+      "dex": 485
+    },
+    {
+      "nombre": "Latias",
+      "tipo_incursion": "5 estrellas",
+      "desde": "2026-12-08",
+      "dex": 380
+    },
+    {
+      "nombre": "Latios",
+      "tipo_incursion": "5 estrellas",
+      "desde": "2026-12-08",
+      "dex": 381
+    },
+    {
+      "nombre": "Regieleki",
+      "tipo_incursion": "5 estrellas",
+      "desde": "2026-12-08",
+      "dex": 894
+    },
+    {
+      "nombre": "Terrakion",
+      "tipo_incursion": "5 estrellas",
+      "desde": "2026-12-08",
+      "dex": 639
+    },
+    {
+      "nombre": "Virizion",
+      "tipo_incursion": "5 estrellas",
+      "desde": "2026-12-08",
+      "dex": 640
+    },
+    {
+      "nombre": "Mega Gengar",
       "tipo_incursion": "Mega",
-      "desde": "2026-12-02",
-      "dex": 80
-    },
-    {
-      "nombre": "Dialga Oscuro",
-      "tipo_incursion": "Oscuro",
-      "desde": "2026-12-02",
-      "dex": 483
+      "desde": "2026-12-09",
+      "dex": 94
     }
   ]
 }

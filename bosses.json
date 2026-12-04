@@ -1,5 +1,5 @@
 {
-  "semana": "Actualizado el 2026-12-02",
+  "semana": "Actualizado el 2026-12-04",
   "nota": "Datos generados automáticamente a partir de simulaciones de Pokébattler (atacantes nivel 40). Son estimaciones.",
   "fuente": "Datos: Pokébattler (pokebattler.com)",
   "jefes": [
@@ -77,10 +77,10 @@
           "verificar": false
         },
         {
-          "pokemon": "Kyurem White",
-          "dex": 0,
-          "rapido": "Dragon Breath",
-          "cargado": "Ice Burn",
+          "pokemon": "Haxorus Oscuro",
+          "dex": 612,
+          "rapido": "Dragon Tail",
+          "cargado": "Breaking Swipe",
           "verificar": false
         }
       ]
@@ -133,13 +133,6 @@
       },
       "atacantes": [
         {
-          "pokemon": "Mega Raichu Y",
-          "dex": 26,
-          "rapido": "Thunder Shock",
-          "cargado": "Zap Cannon Plus",
-          "verificar": false
-        },
-        {
           "pokemon": "Mega Houndoom",
           "dex": 229,
           "rapido": "Snarl",
@@ -147,10 +140,10 @@
           "verificar": false
         },
         {
-          "pokemon": "Necrozma Dawn Wings",
-          "dex": 0,
-          "rapido": "Shadow Claw",
-          "cargado": "Moongeist Beam",
+          "pokemon": "Mega Raichu Y",
+          "dex": 26,
+          "rapido": "Thunder Shock",
+          "cargado": "Zap Cannon Plus",
           "verificar": false
         },
         {
@@ -161,6 +154,13 @@
           "verificar": false
         },
         {
+          "pokemon": "Necrozma Dawn Wings",
+          "dex": 0,
+          "rapido": "Shadow Claw",
+          "cargado": "Moongeist Beam",
+          "verificar": false
+        },
+        {
           "pokemon": "Mega Manectric",
           "dex": 310,
           "rapido": "Thunder Fang",
@@ -168,10 +168,10 @@
           "verificar": false
         },
         {
-          "pokemon": "Mega Raichu X",
-          "dex": 26,
-          "rapido": "Thunder Shock",
-          "cargado": "Volt Tackle Plus",
+          "pokemon": "Mega Sceptile",
+          "dex": 254,
+          "rapido": "Fury Cutter",
+          "cargado": "Frenzy Plant",
           "verificar": false
         }
       ]

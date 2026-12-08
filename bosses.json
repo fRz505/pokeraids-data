@@ -1,8 +1,358 @@
 {
-  "semana": "Actualizado el 2026-12-04",
+  "semana": "Actualizado el 2026-12-08",
   "nota": "Datos generados automáticamente a partir de simulaciones de Pokébattler (atacantes nivel 40). Son estimaciones.",
   "fuente": "Datos: Pokébattler (pokebattler.com)",
   "jefes": [
+    {
+      "id": "cobalion",
+      "nombre": "Cobalion",
+      "dex": 638,
+      "tipo_incursion": "5 estrellas",
+      "tipos": [
+        "Acero",
+        "Lucha"
+      ],
+      "debilidades": [
+        {
+          "tipo": "Fuego",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Lucha",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Tierra",
+          "multiplicador": 1.6
+        }
+      ],
+      "jugadores": {
+        "minimo": 1,
+        "recomendado": 2,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [],
+        "evitar": [],
+        "nota": "El clima casi no cambia el resultado en este jefe.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
+          "pokemon": "Mega Mewtwo X",
+          "dex": 150,
+          "rapido": "Counter",
+          "cargado": "Dynamic Punch Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Delphox",
+          "dex": 655,
+          "rapido": "Fire Spin",
+          "cargado": "Mystical Fire Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Lucario",
+          "dex": 448,
+          "rapido": "Force Palm",
+          "cargado": "Aura Sphere",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Mewtwo Y",
+          "dex": 150,
+          "rapido": "Counter",
+          "cargado": "Future Sight Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Blaziken",
+          "dex": 257,
+          "rapido": "Counter",
+          "cargado": "Aura Sphere",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Falinks",
+          "dex": 870,
+          "rapido": "Counter",
+          "cargado": "Brick Break Plus",
+          "verificar": false
+        }
+      ]
+    },
+    {
+      "id": "heatran",
+      "nombre": "Heatran",
+      "dex": 485,
+      "tipo_incursion": "5 estrellas",
+      "tipos": [
+        "Fuego",
+        "Acero"
+      ],
+      "debilidades": [
+        {
+          "tipo": "Tierra",
+          "multiplicador": 2.56
+        },
+        {
+          "tipo": "Agua",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Lucha",
+          "multiplicador": 1.6
+        }
+      ],
+      "jugadores": {
+        "minimo": 1,
+        "recomendado": 2,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [],
+        "evitar": [],
+        "nota": "El clima casi no cambia el resultado en este jefe.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
+          "pokemon": "Primal Groudon",
+          "dex": 383,
+          "rapido": "Mud Shot",
+          "cargado": "Precipice Blades",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Garchomp",
+          "dex": 445,
+          "rapido": "Mud Shot",
+          "cargado": "Earth Power",
+          "verificar": false
+        },
+        {
+          "pokemon": "Groudon Oscuro",
+          "dex": 383,
+          "rapido": "Mud Shot",
+          "cargado": "Precipice Blades",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Mewtwo X",
+          "dex": 150,
+          "rapido": "Counter",
+          "cargado": "Dynamic Punch Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Garchomp Oscuro",
+          "dex": 445,
+          "rapido": "Mud Shot",
+          "cargado": "Earth Power",
+          "verificar": false
+        },
+        {
+          "pokemon": "Landorus Therian",
+          "dex": 0,
+          "rapido": "Mud Shot",
+          "cargado": "Sandsear Storm",
+          "verificar": false
+        }
+      ]
+    },
+    {
+      "id": "latias",
+      "nombre": "Latias",
+      "dex": 380,
+      "tipo_incursion": "5 estrellas",
+      "tipos": [
+        "Dragón",
+        "Psíquico"
+      ],
+      "debilidades": [
+        {
+          "tipo": "Hielo",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Bicho",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Fantasma",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Dragón",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Siniestro",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Hada",
+          "multiplicador": 1.6
+        }
+      ],
+      "jugadores": {
+        "minimo": 2,
+        "recomendado": 2,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [
+          "Viento",
+          "Niebla"
+        ],
+        "evitar": [],
+        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
+          "pokemon": "Eternatus",
+          "dex": 890,
+          "rapido": "Dragon Tail",
+          "cargado": "Dynamax Cannon",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Rayquaza",
+          "dex": 384,
+          "rapido": "Dragon Tail",
+          "cargado": "Breaking Swipe",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Dragonite",
+          "dex": 149,
+          "rapido": "Dragon Tail",
+          "cargado": "Outrage Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Chandelure",
+          "dex": 609,
+          "rapido": "Hex",
+          "cargado": "Ominous Wind Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Garchomp",
+          "dex": 445,
+          "rapido": "Dragon Tail",
+          "cargado": "Breaking Swipe",
+          "verificar": false
+        },
+        {
+          "pokemon": "Necrozma Dawn Wings",
+          "dex": 0,
+          "rapido": "Shadow Claw",
+          "cargado": "Moongeist Beam",
+          "verificar": false
+        }
+      ]
+    },
+    {
+      "id": "latios",
+      "nombre": "Latios",
+      "dex": 381,
+      "tipo_incursion": "5 estrellas",
+      "tipos": [
+        "Dragón",
+        "Psíquico"
+      ],
+      "debilidades": [
+        {
+          "tipo": "Hielo",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Bicho",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Fantasma",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Dragón",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Siniestro",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Hada",
+          "multiplicador": 1.6
+        }
+      ],
+      "jugadores": {
+        "minimo": 2,
+        "recomendado": 2,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [
+          "Viento",
+          "Niebla"
+        ],
+        "evitar": [],
+        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
+          "pokemon": "Mega Rayquaza",
+          "dex": 384,
+          "rapido": "Dragon Tail",
+          "cargado": "Breaking Swipe",
+          "verificar": false
+        },
+        {
+          "pokemon": "Eternatus",
+          "dex": 890,
+          "rapido": "Dragon Tail",
+          "cargado": "Dynamax Cannon",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Dragonite",
+          "dex": 149,
+          "rapido": "Dragon Tail",
+          "cargado": "Outrage Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Chandelure",
+          "dex": 609,
+          "rapido": "Hex",
+          "cargado": "Ominous Wind Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Houndoom",
+          "dex": 229,
+          "rapido": "Snarl",
+          "cargado": "Dark Pulse Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Garchomp",
+          "dex": 445,
+          "rapido": "Dragon Tail",
+          "cargado": "Breaking Swipe",
+          "verificar": false
+        }
+      ]
+    },
     {
       "id": "regidrago",
       "nombre": "Regidrago",
@@ -81,6 +431,272 @@
           "dex": 612,
           "rapido": "Dragon Tail",
           "cargado": "Breaking Swipe",
+          "verificar": false
+        }
+      ]
+    },
+    {
+      "id": "regieleki",
+      "nombre": "Regieleki",
+      "dex": 894,
+      "tipo_incursion": "5 estrellas",
+      "tipos": [
+        "Eléctrico"
+      ],
+      "debilidades": [
+        {
+          "tipo": "Tierra",
+          "multiplicador": 1.6
+        }
+      ],
+      "jugadores": {
+        "minimo": 1,
+        "recomendado": 2,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [
+          "Viento"
+        ],
+        "evitar": [],
+        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
+          "pokemon": "Primal Groudon",
+          "dex": 383,
+          "rapido": "Mud Shot",
+          "cargado": "Precipice Blades",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Mewtwo Y",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Future Sight Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Garchomp",
+          "dex": 445,
+          "rapido": "Mud Shot",
+          "cargado": "Earth Power",
+          "verificar": false
+        },
+        {
+          "pokemon": "Groudon Oscuro",
+          "dex": 383,
+          "rapido": "Mud Shot",
+          "cargado": "Precipice Blades",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Mewtwo X",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Dynamic Punch Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Garchomp Oscuro",
+          "dex": 445,
+          "rapido": "Mud Shot",
+          "cargado": "Earth Power",
+          "verificar": false
+        }
+      ]
+    },
+    {
+      "id": "terrakion",
+      "nombre": "Terrakion",
+      "dex": 639,
+      "tipo_incursion": "5 estrellas",
+      "tipos": [
+        "Roca",
+        "Lucha"
+      ],
+      "debilidades": [
+        {
+          "tipo": "Agua",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Planta",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Lucha",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Tierra",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Psíquico",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Acero",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Hada",
+          "multiplicador": 1.6
+        }
+      ],
+      "jugadores": {
+        "minimo": 1,
+        "recomendado": 2,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [
+          "Nieve",
+          "Viento"
+        ],
+        "evitar": [],
+        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
+          "pokemon": "Mega Mewtwo Y",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Future Sight Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Mewtwo X",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Dynamic Punch Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Lucario",
+          "dex": 448,
+          "rapido": "Force Palm",
+          "cargado": "Aura Sphere",
+          "verificar": false
+        },
+        {
+          "pokemon": "Zamazenta Crowned Shield",
+          "dex": 0,
+          "rapido": "Metal Claw",
+          "cargado": "Behemoth Bash",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Starmie",
+          "dex": 121,
+          "rapido": "Psywave",
+          "cargado": "Liquidation Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mewtwo Oscuro",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Psystrike",
+          "verificar": false
+        }
+      ]
+    },
+    {
+      "id": "virizion",
+      "nombre": "Virizion",
+      "dex": 640,
+      "tipo_incursion": "5 estrellas",
+      "tipos": [
+        "Planta",
+        "Lucha"
+      ],
+      "debilidades": [
+        {
+          "tipo": "Volador",
+          "multiplicador": 2.56
+        },
+        {
+          "tipo": "Fuego",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Hielo",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Veneno",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Psíquico",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Hada",
+          "multiplicador": 1.6
+        }
+      ],
+      "jugadores": {
+        "minimo": 1,
+        "recomendado": 2,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [
+          "Viento"
+        ],
+        "evitar": [],
+        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
+          "pokemon": "Mega Rayquaza",
+          "dex": 384,
+          "rapido": "Air Slash",
+          "cargado": "Dragon Ascent",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Staraptor",
+          "dex": 398,
+          "rapido": "Wing Attack",
+          "cargado": "Brave Bird Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Skarmory",
+          "dex": 227,
+          "rapido": "Air Slash",
+          "cargado": "Drill Peck Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Moltres Oscuro",
+          "dex": 146,
+          "rapido": "Wing Attack",
+          "cargado": "Fly",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Mewtwo Y",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Future Sight Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Rayquaza",
+          "dex": 384,
+          "rapido": "Air Slash",
+          "cargado": "Dragon Ascent",
           "verificar": false
         }
       ]
@@ -254,48 +870,6 @@
     }
   ],
   "proximos": [
-    {
-      "nombre": "Cobalion",
-      "tipo_incursion": "5 estrellas",
-      "desde": "2026-12-08",
-      "dex": 638
-    },
-    {
-      "nombre": "Heatran",
-      "tipo_incursion": "5 estrellas",
-      "desde": "2026-12-08",
-      "dex": 485
-    },
-    {
-      "nombre": "Latias",
-      "tipo_incursion": "5 estrellas",
-      "desde": "2026-12-08",
-      "dex": 380
-    },
-    {
-      "nombre": "Latios",
-      "tipo_incursion": "5 estrellas",
-      "desde": "2026-12-08",
-      "dex": 381
-    },
-    {
-      "nombre": "Regieleki",
-      "tipo_incursion": "5 estrellas",
-      "desde": "2026-12-08",
-      "dex": 894
-    },
-    {
-      "nombre": "Terrakion",
-      "tipo_incursion": "5 estrellas",
-      "desde": "2026-12-08",
-      "dex": 639
-    },
-    {
-      "nombre": "Virizion",
-      "tipo_incursion": "5 estrellas",
-      "desde": "2026-12-08",
-      "dex": 640
-    },
     {
       "nombre": "Mega Gengar",
       "tipo_incursion": "Mega",

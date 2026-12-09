@@ -1,5 +1,5 @@
 {
-  "semana": "Actualizado el 2026-12-08",
+  "semana": "Actualizado el 2026-12-09",
   "nota": "Datos generados automáticamente a partir de simulaciones de Pokébattler (atacantes nivel 40). Son estimaciones.",
   "fuente": "Datos: Pokébattler (pokebattler.com)",
   "jefes": [
@@ -702,6 +702,93 @@
       ]
     },
     {
+      "id": "gengar-mega",
+      "nombre": "Mega Gengar",
+      "dex": 94,
+      "tipo_incursion": "Mega",
+      "tipos": [
+        "Fantasma",
+        "Veneno"
+      ],
+      "debilidades": [
+        {
+          "tipo": "Tierra",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Psíquico",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Fantasma",
+          "multiplicador": 1.6
+        },
+        {
+          "tipo": "Siniestro",
+          "multiplicador": 1.6
+        }
+      ],
+      "jugadores": {
+        "minimo": 1,
+        "recomendado": 1,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [
+          "Viento",
+          "Niebla"
+        ],
+        "evitar": [],
+        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
+          "pokemon": "Mega Mewtwo Y",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Future Sight Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Mewtwo X",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Psystrike",
+          "verificar": false
+        },
+        {
+          "pokemon": "Necrozma Dawn Wings",
+          "dex": 0,
+          "rapido": "Psycho Cut",
+          "cargado": "Moongeist Beam",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Chandelure",
+          "dex": 609,
+          "rapido": "Hex",
+          "cargado": "Ominous Wind Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Houndoom",
+          "dex": 229,
+          "rapido": "Snarl",
+          "cargado": "Dark Pulse Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mewtwo Oscuro",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Psystrike",
+          "verificar": false
+        }
+      ]
+    },
+    {
       "id": "slowbro-mega",
       "nombre": "Mega Slowbro",
       "dex": 80,
@@ -871,10 +958,16 @@
   ],
   "proximos": [
     {
-      "nombre": "Mega Gengar",
+      "nombre": "Ho Oh",
+      "tipo_incursion": "5 estrellas",
+      "desde": "2026-12-16",
+      "dex": 250
+    },
+    {
+      "nombre": "Mega Skarmory",
       "tipo_incursion": "Mega",
-      "desde": "2026-12-09",
-      "dex": 94
+      "desde": "2026-12-16",
+      "dex": 227
     }
   ]
 }

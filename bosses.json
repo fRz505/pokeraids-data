@@ -1,5 +1,5 @@
 {
-  "semana": "Actualizado el 2026-12-10",
+  "semana": "Actualizado el 2026-12-12",
   "nota": "Datos generados automáticamente a partir de simulaciones de Pokébattler (atacantes nivel 40). Son estimaciones.",
   "fuente": "Datos: Pokébattler (pokebattler.com)",
   "jefes": [
@@ -871,6 +871,12 @@
       "tipo_incursion": "5 estrellas",
       "desde": "2026-12-16",
       "dex": 250
+    },
+    {
+      "nombre": "Mewtwo A",
+      "tipo_incursion": "5 estrellas",
+      "desde": "2026-12-19",
+      "dex": 0
     },
     {
       "nombre": "Mega Skarmory",

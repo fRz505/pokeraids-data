@@ -1,5 +1,5 @@
 {
-  "semana": "Actualizado el 2026-12-16",
+  "semana": "Actualizado el 2026-12-19",
   "nota": "Datos generados automáticamente a partir de simulaciones de Pokébattler (atacantes nivel 40). Son estimaciones.",
   "fuente": "Datos: Pokébattler (pokebattler.com)",
   "jefes": [
@@ -82,6 +82,73 @@
           "dex": 409,
           "rapido": "Smack Down",
           "cargado": "Rock Slide",
+          "verificar": false
+        }
+      ]
+    },
+    {
+      "id": "mewtwo-a-form",
+      "nombre": "Mewtwo A",
+      "dex": 0,
+      "tipo_incursion": "5 estrellas",
+      "tipos": [],
+      "debilidades": [],
+      "jugadores": {
+        "minimo": 2,
+        "recomendado": 3,
+        "nota": "Estimación de Pokébattler con atacantes nivel 40: mínimo con los mejores, recomendado con un equipo promedio.",
+        "verificar": false
+      },
+      "clima": {
+        "mejor": [
+          "Niebla",
+          "Lluvia"
+        ],
+        "evitar": [],
+        "nota": "Calculado simulando la pelea con cada clima. Sin clima especial la diferencia es chica.",
+        "verificar": false
+      },
+      "atacantes": [
+        {
+          "pokemon": "Mega Houndoom",
+          "dex": 229,
+          "rapido": "Snarl",
+          "cargado": "Dark Pulse Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Chandelure",
+          "dex": 609,
+          "rapido": "Hex",
+          "cargado": "Ominous Wind Plus",
+          "verificar": false
+        },
+        {
+          "pokemon": "Necrozma Dawn Wings",
+          "dex": 0,
+          "rapido": "Psycho Cut",
+          "cargado": "Moongeist Beam",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Mewtwo Y",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Shadow Ball",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Tyranitar",
+          "dex": 248,
+          "rapido": "Bite",
+          "cargado": "Brutal Swing",
+          "verificar": false
+        },
+        {
+          "pokemon": "Mega Mewtwo X",
+          "dex": 150,
+          "rapido": "Psycho Cut",
+          "cargado": "Shadow Ball",
           "verificar": false
         }
       ]
@@ -249,12 +316,6 @@
       "tipo_incursion": "5 estrellas",
       "desde": "2026-12-23",
       "dex": 249
-    },
-    {
-      "nombre": "Mewtwo A",
-      "tipo_incursion": "5 estrellas",
-      "desde": "2026-12-19",
-      "dex": 0
     },
     {
       "nombre": "Mega Glalie",
